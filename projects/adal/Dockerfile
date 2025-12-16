@@ -14,9 +14,9 @@
 #
 ################################################################################
 
-FROM gcr.io/oss-fuzz-base/base-builder-python
+FROM gcr.io/oss-fuzz-base/base-builder-python  
 
-RUN git clone https://github.com/AzureAD/azure-activedirectory-library-for-python adsl
-WORKDIR adsl
-
-COPY build.sh fuzz_*.py $SRC/
+RUN git clone https://github.com/AzureAD/azure-activedirectory-library-for-python adsl 
+WORKDIR adsl 
+ 
+COPY build.sh fuzz_*.py $SRC/ 
